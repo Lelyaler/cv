@@ -1291,7 +1291,9 @@ body::after,
   /* Page Break Rules */
   .project-card,
   .edu-item,
-  .skill-category {
+  .skill-category,
+  .job-header,
+  .timeline-item:last-child {
     page-break-inside: avoid;
     break-inside: avoid;
   }
